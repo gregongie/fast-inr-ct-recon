@@ -1,7 +1,6 @@
-# Fast and Memory-efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction
+# Fast and Memory-Efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction with Voxel-Based Projectors
 
-Code to reproduce the results in the paper "Fast and Memory-efficient Optimization of Implicit Neural
-Representations for 3D CT Reconstruction" by Mahrokh Najaf and Gregory Ongie.
+Code to reproduce the results in the paper "Fast and Memory-Efficient Optimization of Implicit Neural Representations for 3D CT Reconstruction with Voxel-Based Projectors" by Mahrokh Najaf and Gregory Ongie.
 
 The code reconstructs a 3D volume from sparse-view cone-beam CT projections
 with an implicit neural representation (INR). Any of the four architectures
@@ -99,13 +98,6 @@ python make_baselines_chicken.py --data_dir $C --out_dir baselines_chicken \
 python prepare_chicken_data.py --data_dir $C --gt_path baselines_chicken/cgls_full.npy \
     --out chicken_data_30views.npz
 ```
-
-<!-- CGLS is 100 iterations of the LEAP least squares solver with the SQS
-preconditioner and the nonnegativity constraint. TV (`--tv`) is the constrained
-TV reconstruction of the paper: 5000 iterations, with the TV bound set to 0.8
-times the TV of the reference volume. The baseline scripts also write
-`baseline_metrics.json` with the MSE of the baselines in the same evaluation
-region as the INR runs. -->
 
 ## General Usage
 
